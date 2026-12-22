@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>umar6700 — Xorijiy Tillar, Dasturlash va Sun'iy Intellekt O'quv Markazi</title>
+  <meta
+    name="description"
+    content="umar6700 o'quv markazi: Ingliz, Rus, Nemis va Turk tillarini o'sha davlatning haqiqiy mutaxassis ustozlaridan o'rganing, shuningdek zamonaviy Dasturlash va Sun'iy Intellekt kurslariga yoziling."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="umar6700 bosh sahifa">
+        <span class="brand-mark">u67</span>
+        <span class="brand-text">umar<span>6700</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Asosiy navigatsiya">
+        <a href="#kurslar">Kurslar</a>
+        <a href="#ustozlar">Xorijlik ustozlar</a>
+        <a href="#guruhlar">Guruhlar</a>
+        <a href="#texnologiya">IT va Sun'iy Intellekt</a>
+        <a href="#tanlov">Kurs tanlash</a>
+      </nav>
+
+      <div class="header-actions" id="headerActions">
+        <button type="button" class="btn btn-secondary btn-sm" id="openRegisterBtn">Ro'yxatdan o'tish</button>
+        <a href="#guruhlar" class="btn btn-primary btn-sm">Guruhlarga qo'shilish</a>
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          type="button"
+          aria-label="Menyuni ochish"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#kurslar" class="mobile-nav-link">Kurslar</a>
+    <a href="#ustozlar" class="mobile-nav-link">Xorijlik ustozlar</a>
+    <a href="#guruhlar" class="mobile-nav-link">Ochiq guruhlar</a>
+    <a href="#texnologiya" class="mobile-nav-link">IT va Sun'iy Intellekt</a>
+    <a href="#tanlov" class="mobile-nav-link">Kurs tanlash</a>
+    <button type="button" class="btn btn-secondary mobile-nav-link" id="mobileRegisterBtn">Saytda ro'yxatdan o'tish</button>
+    <a href="#guruhlar" class="btn btn-primary mobile-nav-link">Guruhlarga qo'shilish</a>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">umar6700 Akademiyasi • Yangi avlod ta'limi</span>
+          <h1 class="hero-title">
+            Tillar — <span class="highlight">haqiqiy ustozlardan</span>, kelajak kasblari — amaliyotda.
+          </h1>
+          <p class="hero-desc">
+            <strong>umar6700</strong> o'quv markazida Ingliz, Rus, Nemis va Turk tillarini aynan o'sha
+            davlatlardan kelgan native speaker o'qituvchilardan o'rganing. Shu bilan birga
+            <strong>Dasturlash</strong> va <strong>Sun'iy Intellekt</strong> kurslari orqali xalqaro IT bozoriga tayyorlaning.
+          </p>
+
+          <div class="hero-flags" aria-label="O'rgatiladigan tillar va yo'nalishlar">
+            <span class="flag-pill">🇬🇧 Ingliz tili • London</span>
+            <span class="flag-pill">🇷🇺 Rus tili • Sankt-Peterburg</span>
+            <span class="flag-pill">🇩🇪 Nemis tili • Berlin</span>
+            <span class="flag-pill">🇹🇷 Turk tili • Istanbul</span>
+            <span class="flag-pill">💻 Dasturlash</span>
+            <span class="flag-pill">🤖 Sun'iy Intellekt</span>
+          </div>
+
+          <div class="hero-cta">
+            <a href="#royxat" class="btn btn-primary">Bepul sinov darsiga yozilish</a>
+            <a href="#kurslar" class="btn btn-secondary">Barcha kurslarni ko'rish</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>4 ta til</strong>
+              <span>100% xorijlik native ustozlar</span>
+            </div>
+            <div class="stat-item">
+              <strong>2 ta IT trek</strong>
+              <span>Full-Stack Dasturlash &amp; AI</span>
+            </div>
+            <div class="stat-item">
+              <strong>10–12 kishi</strong>
+              <span>Har bir guruhda maksimal son</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-image-card">
+            <img
+              src="assets/hero-campus.svg"
+              alt="umar6700 o'quv markazi: xorijiy tillar va Sun'iy Intellekt studiyasi"
+            />
+            <span class="hero-top-badge">Oflayn &amp; Jonli Onlayn</span>
+            <div class="hero-float-card">
+              <div>
+                <strong>Native Speaking + AI Lab</strong>
+                <p>Har bir tilda jonli muloqot va amaliy loyihalar</p>
+              </div>
+              <a href="#ustozlar" class="btn btn-accent btn-sm">Ustozlar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section section-warm" id="kurslar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">O'quv dasturlari</span>
+            <h2 class="section-title">umar6700 asosiy kurslari</h2>
+            <p class="section-subtitle">
+              Har bir til kursi o'sha mamlakatdan tashrif buyurgan tajribali ustozlar bilan, IT kurslar esa amaliy loyihalar asosida olib boriladi.
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Kurs toifalari">
+            <button class="filter-tab active" data-filter="all" type="button">Barchasi (6)</button>
+            <button class="filter-tab" data-filter="language" type="button">Xorijiy tillar</button>
+            <button class="filter-tab" data-filter="programming" type="button">Dasturlash</button>
+            <button class="filter-tab" data-filter="ai" type="button">Sun'iy intellekt</button>
+          </div>
+        </div>
+
+        <div class="courses-grid" id="coursesGrid">
+          <!-- Rendered cleanly by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Native Teachers Showcase -->
+    <section class="section" id="ustozlar">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow eyebrow-warm">Haqiqiy til muhiti</span>
+          <h2 class="section-title">Har bir til — o'sha davlat ustozidan</h2>
+          <p class="section-subtitle">
+            umar6700 markazida talaffuz va jonli muloqotni soxta usullarsiz, bevosita Buyuk Britaniya, Rossiya, Germaniya va Turkiyadan kelgan ustozlardan o'zlashtirasiz.
+          </p>
+        </div>
+
+        <div class="teachers-grid" id="teachersGrid">
+          <!-- Rendered cleanly by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Study Groups Section -->
+    <section class="section section-warm" id="guruhlar">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow eyebrow-emerald">Qabul ochiq</span>
+            <h2 class="section-title">Ochiq o'quv guruhlariga qo'shiling</h2>
+            <p class="section-subtitle">
+              O'zingizga mos til yoki IT guruhini tanlang. Eslatma: biror guruhga qo'shilish uchun avval saytda ro'yxatdan o'tgan bo'lishingiz kerak.
+            </p>
+          </div>
+          <div id="userStatusBanner" class="user-status-banner"></div>
+        </div>
+
+        <div class="groups-grid" id="groupsGrid">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Programming & AI Dark Spotlight -->
+    <section class="section section-dark" id="texnologiya">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Kelajak ko'nikmalari</span>
+            <h2 class="section-title">Dasturlash va Sun'iy Intellekt maktabi</h2>
+            <p class="section-subtitle">
+              Nazariya bilan cheklanmaymiz: umar6700 laboratoriyasida real veb-tizimlar, backend API va zamonaviy AI agentlar yaratasiz.
+            </p>
+          </div>
+          <a href="#royxat" class="btn btn-accent">IT bepul master-klassga yozilish</a>
+        </div>
+
+        <div class="tech-grid">
+          <article class="tech-panel">
+            <div>
+              <span class="eyebrow">6 oylik intensiv trek</span>
+              <h3 class="section-title" style="font-size: 1.65rem; margin-bottom: 0.4rem;">
+                Full-Stack Dasturlash
+              </h3>
+              <p style="color: var(--text-on-dark-muted); margin: 0;">
+                Noldan boshlab zamonaviy veb-ilovalar va server arxitekturasini yaratishni o'rganing.
+              </p>
+            </div>
+            <ul class="tech-list">
+              <li>
+                <span class="tech-check">✓</span>
+                <span><strong>Frontend asoslari:</strong> HTML5, CSS3, zamonaviy JavaScript (ES6+), TypeScript va React.</span>
+              </li>
+              <li>
+                <span class="tech-check">✓</span>
+                <span><strong>Backend va ma'lumotlar bazasi:</strong> Python / Node.js, REST API, PostgreSQL va autentifikatsiya.</span>
+              </li>
+              <li>
+                <span class="tech-check">✓</span>
+                <span><strong>Real portfolio:</strong> GitHub profil, Docker asoslari va 4 ta yakuniy tijorat loyiha.</span>
+              </li>
+            </ul>
+            <div style="margin-top: auto; padding-top: 0.5rem;">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-course="programming">
+                Dastur tafsilotini ko'rish
+              </button>
+            </div>
+          </article>
+
+          <article class="tech-panel">
+            <div>
+              <span class="eyebrow eyebrow-warm">5 oylik amaliy trek</span>
+              <h3 class="section-title" style="font-size: 1.65rem; margin-bottom: 0.4rem;">
+                Sun'iy Intellekt (AI &amp; ML)
+              </h3>
+              <p style="color: var(--text-on-dark-muted); margin: 0;">
+                Machine Learning, LLM modellari va biznes uchun aqlli AI yordamchilar qurish bo'yicha mukammal kurs.
+              </p>
+            </div>
+            <ul class="tech-list">
+              <li>
+                <span class="tech-check">✓</span>
+                <span><strong>Python &amp; Data Science:</strong> NumPy, Pandas, ma'lumotlarni tahlil qilish va vizualizatsiya.</span>
+              </li>
+              <li>
+                <span class="tech-check">✓</span>
+                <span><strong>Machine Learning &amp; Deep Learning:</strong> Scikit-learn, PyTorch, kompyuter ko'rishi (CV) modellari.</span>
+              </li>
+              <li>
+                <span class="tech-check">✓</span>
+                <span><strong>Generative AI &amp; Agentlar:</strong> Prompt engineering, RAG tizimlari, LLM API va Telegram AI botlar.</span>
+              </li>
+            </ul>
+            <div style="margin-top: auto; padding-top: 0.5rem;">
+              <button class="btn btn-secondary btn-sm" type="button" data-open-course="ai">
+                Dastur tafsilotini ko'rish
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Course Recommender -->
+    <section class="section" id="tanlov">
+      <div class="container">
+        <div class="finder-card">
+          <div class="finder-grid">
+            <div>
+              <span class="eyebrow eyebrow-emerald">Aqlli yo'naltirgich</span>
+              <h2 class="section-title" style="font-size: 1.85rem;">
+                O'zingizga mos kursni 10 soniyada toping
+              </h2>
+              <div class="finder-steps">
+                <div class="finder-group">
+                  <label>1. Qaysi yo'nalish sizni qiziqtiradi?</label>
+                  <div class="chip-select" data-finder="interest">
+                    <button type="button" class="chip-btn active" data-value="english">🇬🇧 Ingliz tili</button>
+                    <button type="button" class="chip-btn" data-value="russian">🇷🇺 Rus tili</button>
+                    <button type="button" class="chip-btn" data-value="german">🇩🇪 Nemis tili</button>
+                    <button type="button" class="chip-btn" data-value="turkish">🇹🇷 Turk tili</button>
+                    <button type="button" class="chip-btn" data-value="programming">💻 Dasturlash</button>
+                    <button type="button" class="chip-btn" data-value="ai">🤖 Sun'iy intellekt</button>
+                  </div>
+                </div>
+
+                <div class="finder-group">
+                  <label>2. Hozirgi darajangiz qanday?</label>
+                  <div class="chip-select" data-finder="level">
+                    <button type="button" class="chip-btn active" data-value="beginner">Noldan (Boshlang'ich)</button>
+                    <button type="button" class="chip-btn" data-value="intermediate">O'rtacha (Baza bor)</button>
+                    <button type="button" class="chip-btn" data-value="advanced">Yuqori / Natija uchun</button>
+                  </div>
+                </div>
+
+                <div class="finder-group">
+                  <label>3. Dars formati</label>
+                  <div class="chip-select" data-finder="format">
+                    <button type="button" class="chip-btn active" data-value="offline">Oflayn (Markazda)</button>
+                    <button type="button" class="chip-btn" data-value="online">Jonli Onlayn</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="finder-result" id="finderResult">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why umar6700 -->
+    <section class="section section-warm">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">Afzalliklar</span>
+          <h2 class="section-title">Nega aynan umar6700?</h2>
+          <p class="section-subtitle">
+            O'quvchilarimiz til to'sig'ini tez yengib o'tishi va IT sohasida kuchli mutaxassis bo'lishi uchun barcha sharoitlar yaratilgan.
+          </p>
+        </div>
+
+        <div class="advantages-grid">
+          <div class="adv-card">
+            <div class="adv-num">01</div>
+            <h3>Haqiqiy Native Ustozlar</h3>
+            <p>Har bir tilni o'sha davlatning o'qituvchisi o'tadi — jonli aksent, madaniyat va zamonaviy nutq.</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-num">02</div>
+            <h3>Kichik Guruhlar</h3>
+            <p>10–12 nafar o'quvchidan iborat guruhlar har bir tinglovchiga individual e'tibor berish imkonini beradi.</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-num">03</div>
+            <h3>Til + IT Integratsiyasi</h3>
+            <p>Dasturlash va Sun'iy Intellektni o'rganish bilan birga texnik ingliz va nemis tillarini ham rivojlantirasiz.</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-num">04</div>
+            <h3>Sertifikat va Karyera</h3>
+            <p>Kurs yakunida rasmiy sertifikat, IELTS/TestDaF/TÖMER tayyorgarligi hamda IT portfolio taqdimoti.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">Bitiruvchilar fikri</span>
+          <h2 class="section-title">O'quvchilarimiz natijalari</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="quote-card">
+            <div class="quote-stars">★★★★★</div>
+            <blockquote>
+              “Oliver ustoz bilan 5 oy davomida Speaking Club va IELTS darslariga qatnadim. Inglizcha fikrlash va talaffuzim butunlay o'zgardi, natijada 7.5 ball oldim.”
+            </blockquote>
+            <div class="quote-author">
+              <strong>Madina Rustamova</strong>
+              <span>Ingliz tili (UK guruhi) bitiruvchisi</span>
+            </div>
+          </article>
+
+          <article class="quote-card">
+            <div class="quote-stars">★★★★★</div>
+            <blockquote>
+              “Germaniyaga Ausbildung dasturi bo'yicha ketishim uchun Lukas Weber menga B2 darajasigacha tayyorlanishda yordam berdi. Nemis tilidagi haqiqiy muloqot juda foydali bo'ldi.”
+            </blockquote>
+            <div class="quote-author">
+              <strong>Jasurbek Alimov</strong>
+              <span>Nemis tili (Berlin guruhi) talabasi</span>
+            </div>
+          </article>
+
+          <article class="quote-card">
+            <div class="quote-stars">★★★★★</div>
+            <blockquote>
+              “umar6700 Sun'iy Intellekt kursida Python va RAG asosida o'z kompaniyamiz uchun AI chatbot yaratdim. Hozir Junior AI Engineer sifatida ishlayapman.”
+            </blockquote>
+            <div class="quote-author">
+              <strong>Dilshod To'rayev</strong>
+              <span>AI &amp; Dasturlash bitiruvchisi</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Form & Contacts -->
+    <section class="section section-warm" id="royxat">
+      <div class="container enroll-wrapper">
+        <div>
+          <span class="eyebrow eyebrow-warm">Ro'yxatdan o'tish</span>
+          <h2 class="section-title">Birinchi bepul sinov darsiga yoziling</h2>
+          <p class="section-subtitle">
+            O'zingiz tanlagan til yoki IT yo'nalishi bo'yicha sinov darsida qatnashing, xorijlik ustoz bilan tanishing va darajangizni bepul aniqlang.
+          </p>
+
+          <div class="enroll-info-cards">
+            <div class="info-box">
+              <div class="info-box-icon">📍</div>
+              <div>
+                <strong>Manzil:</strong>
+                <div style="color: var(--text-secondary); font-size: 0.92rem;">
+                  Toshkent sh., Chilonzor / Markaziy kampus, umar6700 Ta'lim Markazi
+                </div>
+              </div>
+            </div>
+            <div class="info-box">
+              <div class="info-box-icon">🕒</div>
+              <div>
+                <strong>Ish vaqti:</strong>
+                <div style="color: var(--text-secondary); font-size: 0.92rem;">
+                  Dushanba – Shanba, 09:00 dan 21:00 gacha (ertalabki va kechki guruhlar)
+                </div>
+              </div>
+            </div>
+            <div class="info-box">
+              <div class="info-box-icon">📞</div>
+              <div>
+                <strong>Telefon &amp; Telegram:</strong>
+                <div style="color: var(--text-secondary); font-size: 0.92rem;">
+                  +998 (90) 670-00-67 • @umar6700_academy
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="enroll-form-card">
+          <form id="enrollForm" novalidate>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="studentName">Ism va familiyangiz *</label>
+                <input id="studentName" name="studentName" type="text" placeholder="Masalan: Azizbek Karimov" required />
+              </div>
+
+              <div class="form-field">
+                <label for="studentPhone">Telefon raqamingiz *</label>
+                <input id="studentPhone" name="studentPhone" type="tel" placeholder="+998 90 123 45 67" required />
+              </div>
+
+              <div class="form-field">
+                <label for="courseSelect">Kursni tanlang *</label>
+                <select id="courseSelect" name="courseSelect" required>
+                  <option value="english">🇬🇧 Ingliz tili (Oliver Bennett — UK)</option>
+                  <option value="russian">🇷🇺 Rus tili (Elena Volkova — Rossiya)</option>
+                  <option value="german">🇩🇪 Nemis tili (Lukas Weber — Germaniya)</option>
+                  <option value="turkish">🇹🇷 Turk tili (Elif Yılmaz — Turkiya)</option>
+                  <option value="programming">💻 Full-Stack Dasturlash</option>
+                  <option value="ai">🤖 Sun'iy Intellekt (AI &amp; ML)</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="formatSelect">O'qish formati</label>
+                <select id="formatSelect" name="formatSelect">
+                  <option value="Oflayn (Markazda)">Oflayn (Markazda)</option>
+                  <option value="Jonli Onlayn">Jonli Onlayn</option>
+                </select>
+              </div>
+
+              <div class="form-field full">
+                <label for="studentNote">Izoh yoki maqsadingiz (ixtiyoriy)</label>
+                <textarea
+                  id="studentNote"
+                  name="studentNote"
+                  rows="3"
+                  placeholder="Masalan: Kechki guruhda IELTS ga tayyorlanmoqchiman..."
+                ></textarea>
+              </div>
+
+              <div class="form-field full">
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                  Arizani yuborish va joy band qilish
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+            <h3 style="margin: 0 0 0.4rem;">Arizangiz muvaffaqiyatli qabul qilindi!</h3>
+            <p id="formSuccessText" style="margin: 0 0 1rem;"></p>
+            <button type="button" id="resetFormBtn" class="btn btn-secondary btn-sm">
+              Yana ariza yuborish
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="savollar">
+      <div class="container">
+        <div class="section-header-center">
+          <span class="eyebrow">Ko'p beriladigan savollar</span>
+          <h2 class="section-title">Savollaringizga javoblar</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-question" type="button">
+              <span>Noldan boshlovchilar ham xorijlik ustoz darsida tushuna oladimi?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Albatta! Boshlang'ich (A1) guruhlarda native ustozlarimiz maxsus vizual metodika, sekin va aniq talaffuz hamda interaktiv mashqlar bilan dars o'tishadi. Zarur paytda yordamchi koordinator o'zbek tilida tushuntirib boradi.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Dasturlash va Sun'iy Intellekt kurslariga kirish uchun oldindan tajriba kerakmi?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Yo'q, dasturlash asoslari noldan boshlab o'rgatiladi. Sun'iy Intellekt kursida esa birinchi oyda Python va matematika asoslari mustahkamlanib, keyin Machine Learning va LLM loyihalariga o'tiladi.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Darslar qaysi vaqtlarda va qanday formatda o'tiladi?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Siz o'zingizga qulay ertalabki (09:00), kunduzgi (14:00) yoki kechki (18:30) guruhlardan birini tanlashingiz mumkin. Barcha kurslar oflayn hamda jonli onlayn formatda mavjud.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question" type="button">
+              <span>Birinchi sinov darsi chindan ham bepulmi?</span>
+              <span>+</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Ha, umar6700 markazida barcha yo'nalishlar bo'yicha birinchi sinov darsi va darajani aniqlash suhbati mutlaqo bepul.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand" style="color: #ffffff; margin-bottom: 0.9rem;">
+            <span class="brand-mark">u67</span>
+            <span class="brand-text">umar<span style="color: #93b0ff;">6700</span></span>
+          </a>
+          <p style="color: var(--text-on-dark-muted); max-width: 34ch; font-size: 0.92rem;">
+            Xorijiy tillarni haqiqiy native ustozlardan va zamonaviy Dasturlash hamda Sun'iy Intellekt kasblarini amaliyotda o'rgatuvchi markaz.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Tillar</h4>
+          <ul>
+            <li><a href="#kurslar">Ingliz tili (UK)</a></li>
+            <li><a href="#kurslar">Rus tili (Rossiya)</a></li>
+            <li><a href="#kurslar">Nemis tili (Germaniya)</a></li>
+            <li><a href="#kurslar">Turk tili (Turkiya)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>IT Yo'nalishlar</h4>
+          <ul>
+            <li><a href="#texnologiya">Full-Stack Dasturlash</a></li>
+            <li><a href="#texnologiya">Sun'iy Intellekt (AI)</a></li>
+            <li><a href="#tanlov">Kurs tanlash yordamchisi</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Bog'lanish</h4>
+          <ul>
+            <li>+998 (90) 670-00-67</li>
+            <li>info@umar6700.uz</li>
+            <li>@umar6700_academy</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 umar6700 O'quv Markazi. Barcha huquqlar himoyalangan.</span>
+        <span>Ingliz • Rus • Nemis • Turk • Dasturlash • Sun'iy Intellekt</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Course Syllabus Modal -->
+  <div class="modal-backdrop" id="syllabusModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="modalCloseBtn" type="button" aria-label="Yopish">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Site Registration Modal -->
+  <div class="modal-backdrop" id="authModal" role="dialog" aria-modal="true" aria-labelledby="authModalTitle">
+    <div class="modal-dialog">
+      <button class="modal-close" id="authCloseBtn" type="button" aria-label="Yopish">✕</button>
+      <span class="eyebrow">umar6700 Akkaunt</span>
+      <h2 id="authModalTitle" class="section-title" style="font-size: 1.7rem; margin-top: 0.65rem;">
+        Saytda ro'yxatdan o'tish
+      </h2>
+      <div class="auth-gate-alert" id="authGateAlert" hidden>
+        <strong>⚠️ Avval ro'yxatdan o'ting!</strong>
+        <span id="authGateAlertText">Biror gruppaga qo'shilishdan oldin saytda ro'yxatdan o'tishingiz kerak.</span>
+      </div>
+      <p style="color: var(--text-secondary); margin: 0.35rem 0 1.25rem; font-size: 0.94rem;">
+        Ro'yxatdan o'tganingizdan so'ng barcha til va IT guruhlariga bir bosishda qo'shila olasiz.
+      </p>
+
+      <form id="registerModalForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field full">
+            <label for="regName">Ism va familiyangiz *</label>
+            <input id="regName" type="text" placeholder="Masalan: Azizbek Karimov" required />
+          </div>
+          <div class="form-field">
+            <label for="regPhone">Telefon raqamingiz *</label>
+            <input id="regPhone" type="tel" placeholder="+998 90 123 45 67" required />
+          </div>
+          <div class="form-field">
+            <label for="regContact">Telegram yoki Email *</label>
+            <input id="regContact" type="text" placeholder="@username yoki email" required />
+          </div>
+          <div class="form-field full">
+            <label for="regPassword">Parol yarating *</label>
+            <input id="regPassword" type="password" placeholder="Kamida 4 ta belgi" required />
+          </div>
+          <div class="form-field full">
+            <button type="submit" class="btn btn-primary" style="width: 100%;">
+              Ro'yxatdan o'tish va davom etish
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Floating Notification Toast -->
+  <div class="toast-banner" id="toastBanner" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

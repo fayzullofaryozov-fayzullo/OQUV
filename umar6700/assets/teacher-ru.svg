@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <rect width="400" height="460" fill="#F6ECE8"/>
+  <circle cx="80" cy="360" r="100" fill="#D96528" fill-opacity="0.1"/>
+  <rect x="30" y="30" width="90" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="75" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#111F1B">🇷🇺 RU</text>
+  <!-- Hair Back -->
+  <path d="M116 205C116 130 154 108 200 108C246 108 284 130 284 205L296 340H104L116 205Z" fill="#7C4D34"/>
+  <!-- Sweater -->
+  <path d="M84 460C84 358 130 314 200 314C270 314 316 358 316 460H84Z" fill="#FBF8F3"/>
+  <path d="M158 318Q200 348 242 318" stroke="#E5DCCF" stroke-width="6" stroke-linecap="round"/>
+  <!-- Neck & Face -->
+  <rect x="180" y="266" width="40" height="54" rx="18" fill="#F7D5BE"/>
+  <ellipse cx="200" cy="204" rx="60" ry="72" fill="#FCE0CC"/>
+  <!-- Hair Bangs -->
+  <path d="M140 190C144 140 172 124 202 124C236 124 256 144 260 190C238 164 214 152 192 152C168 152 152 168 140 190Z" fill="#8C593C"/>
+  <!-- Eyes & Smile -->
+  <circle cx="177" cy="204" r="4.8" fill="#1F2937"/>
+  <circle cx="223" cy="204" r="4.8" fill="#1F2937"/>
+  <path d="M166 190Q177 185 188 190" stroke="#6B422B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M212 190Q223 185 234 190" stroke="#6B422B" stroke-width="3" stroke-linecap="round"/>
+  <path d="M182 234Q200 248 218 234" stroke="#B8564B" stroke-width="4" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <rect width="400" height="460" fill="#E8EEF9"/>
+  <circle cx="320" cy="90" r="90" fill="#2244DD" fill-opacity="0.1"/>
+  <rect x="30" y="30" width="90" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="75" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#111F1B">🇬🇧 UK</text>
+  <!-- Shoulders / Blazer -->
+  <path d="M80 460C80 355 128 310 200 310C272 310 320 355 320 460H80Z" fill="#1B2E59"/>
+  <path d="M168 310L200 385L232 310H168Z" fill="#FFFFFF"/>
+  <path d="M192 332L200 380L208 332L200 318L192 332Z" fill="#B91C1C"/>
+  <!-- Neck & Head -->
+  <rect x="178" y="264" width="44" height="54" rx="20" fill="#F2C6A7"/>
+  <ellipse cx="200" cy="205" rx="64" ry="76" fill="#F7D3BA"/>
+  <!-- Hair -->
+  <path d="M136 188C136 135 168 114 205 114C244 114 266 142 264 188C254 158 232 148 200 148C168 148 148 162 136 188Z" fill="#4A3222"/>
+  <!-- Eyes & Smile -->
+  <circle cx="176" cy="204" r="5" fill="#1F2937"/>
+  <circle cx="224" cy="204" r="5" fill="#1F2937"/>
+  <path d="M164 190Q176 184 188 190" stroke="#4A3222" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M212 190Q224 184 236 190" stroke="#4A3222" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M180 236Q200 252 220 236" stroke="#9A4B3A" stroke-width="4" stroke-linecap="round"/>
+</svg>

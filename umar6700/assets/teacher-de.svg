@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <rect width="400" height="460" fill="#E9EFEA"/>
+  <circle cx="310" cy="110" r="95" fill="#0F7A5A" fill-opacity="0.1"/>
+  <rect x="30" y="30" width="90" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="75" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#111F1B">🇩🇪 DE</text>
+  <!-- Shirt -->
+  <path d="M80 460C80 356 128 312 200 312C272 312 320 356 320 460H80Z" fill="#465D53"/>
+  <path d="M170 312L200 364L230 312H170Z" fill="#FAF8F4"/>
+  <!-- Neck & Face -->
+  <rect x="178" y="264" width="44" height="54" rx="20" fill="#F2C6AA"/>
+  <ellipse cx="200" cy="204" rx="62" ry="74" fill="#F8D4BC"/>
+  <!-- Hair -->
+  <path d="M138 186C140 132 172 114 202 114C238 114 262 138 262 186C248 156 226 146 200 146C174 146 152 158 138 186Z" fill="#8B6842"/>
+  <!-- Glasses -->
+  <rect x="155" y="188" width="38" height="28" rx="8" stroke="#1F2937" stroke-width="3.2" fill="#FFFFFF" fill-opacity="0.15"/>
+  <rect x="207" y="188" width="38" height="28" rx="8" stroke="#1F2937" stroke-width="3.2" fill="#FFFFFF" fill-opacity="0.15"/>
+  <line x1="193" y1="200" x2="207" y2="200" stroke="#1F2937" stroke-width="3.2"/>
+  <circle cx="174" cy="202" r="4.5" fill="#1F2937"/>
+  <circle cx="226" cy="202" r="4.5" fill="#1F2937"/>
+  <path d="M182 236Q200 248 218 236" stroke="#9A4B3A" stroke-width="3.8" stroke-linecap="round"/>
+</svg>

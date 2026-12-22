@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 460" fill="none">
+  <rect width="400" height="460" fill="#FDF0E8"/>
+  <circle cx="320" cy="340" r="95" fill="#D96528" fill-opacity="0.14"/>
+  <rect x="30" y="30" width="90" height="34" rx="17" fill="#FFFFFF"/>
+  <text x="75" y="52" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" font-weight="700" fill="#111F1B">🇹🇷 TR</text>
+  <!-- Hair Back -->
+  <path d="M114 210C114 130 152 106 200 106C248 106 286 130 286 210L302 356H98L114 210Z" fill="#231915"/>
+  <!-- Terracotta Blazer -->
+  <path d="M84 460C84 358 130 314 200 314C270 314 316 358 316 460H84Z" fill="#D96528"/>
+  <path d="M170 314L200 388L230 314H170Z" fill="#FFFFFF"/>
+  <!-- Neck & Face -->
+  <rect x="180" y="266" width="40" height="54" rx="18" fill="#EBB999"/>
+  <ellipse cx="200" cy="204" rx="60" ry="72" fill="#F2C7AA"/>
+  <!-- Hair Front -->
+  <path d="M140 190C144 138 172 122 200 122C232 122 256 140 260 190C240 162 218 150 200 150C180 150 156 164 140 190Z" fill="#2D201B"/>
+  <!-- Eyes & Smile -->
+  <circle cx="177" cy="204" r="5" fill="#1F2937"/>
+  <circle cx="223" cy="204" r="5" fill="#1F2937"/>
+  <path d="M165 189Q177 183 189 189" stroke="#2D201B" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M211 189Q223 183 235 189" stroke="#2D201B" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M180 234Q200 250 220 234" stroke="#B04B44" stroke-width="4" stroke-linecap="round"/>
+</svg>
